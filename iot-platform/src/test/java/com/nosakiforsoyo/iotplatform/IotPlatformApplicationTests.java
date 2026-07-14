@@ -1,10 +1,10 @@
-package com.nosakiforsoyo.iot;
+package com.nosakiforsoyo.iotplatform;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class IotApplicationTests {
+class IotPlatformApplicationTests {
 
     @Test
     void contextLoads() {

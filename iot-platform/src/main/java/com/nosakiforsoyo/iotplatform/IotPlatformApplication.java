@@ -1,13 +1,14 @@
-package com.nosakiforsoyo.iot;
+package com.nosakiforsoyo.iotplatform;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class IotApplication {
+
+public class IotPlatformApplication {
 
     public static void main(String[] args) {
-        SpringApplication.run(IotApplication.class, args);
+        SpringApplication.run(IotPlatformApplication.class, args);
     }
 
 }
